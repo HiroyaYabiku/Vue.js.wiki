@@ -6,7 +6,7 @@
 ## ■ Vue.jsを試すには、JSFiddle が最も簡単
 [https://jsfiddle.net/chrisvfritz/50wL7mdz/](https://jsfiddle.net/chrisvfritz/50wL7mdz/)
 
-JSFiddleはアカウントを作成しなくても使用することができますが、便利な設定を行う為には無料でアカウントを作成する必要があります。
+JSFiddleはアカウントを作成しなくても使用することができますが、**便利な設定を行う為には無料でアカウントを作成**する必要があります。
 
 JSFiddleの使い方・便利な設定<br>
 <pre>
