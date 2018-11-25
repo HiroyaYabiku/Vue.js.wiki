@@ -9,5 +9,7 @@
 JSFiddleはアカウントを作成しなくても使用することができますが、便利な設定を行う為には無料でアカウントを作成する必要があります。
 
 JSFiddleの使い方・便利な設定<br>
-* Auto-run code　→　Runを押さなくても自動でプログラムが実行される<br>
-* clear-console on run　→　Runが実行される度にコンソールをクリアする
+<pre>
+・ Auto-run code　→　Runを押さなくても自動でプログラムが実行される<br>
+・ clear-console on run**　→　Runが実行される度にコンソールをクリアする
+</pre>
