@@ -11,5 +11,5 @@ JSFiddleはアカウントを作成しなくても使用することができま
 JSFiddleの使い方・便利な設定<br>
 <pre>
 ・ Auto-run code　→　Runを押さなくても自動でプログラムが実行される<br>
-・ clear-console on run**　→　Runが実行される度にコンソールをクリアする
+・ clear-console on run　→　Runが実行される度にコンソールをクリアする
 </pre>
