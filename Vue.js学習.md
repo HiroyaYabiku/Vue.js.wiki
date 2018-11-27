@@ -14,24 +14,70 @@ JSFiddleの使い方・便利な設定<br>
 ・ clear-console on run　→　Runが実行される度にコンソールをクリアする
 </pre>
 
-## ■ Vue.jsを読み込もう
+<br>
+<br>
+
+## ■ Vue.jsをCDNから読み込もう
 ### Vue.js org
 https://jp.vuejs.org/v2/guide/installation.html#ad
 
 <br>
+<br>
 
-## ■ Vueインスタンスとは
+## ■ Vueインスタンス
 インスタンスとは、クラス（設計図）を実体化すること。オブジェクト志向のプログラミング言語で使います。
 
 <pre>
 var vm = new Vue({
-  // オプション
+  // options
   オプション名: 値 　←　左記のようにハッシュ形式で指定
 })
 </pre>
 Vue関数に『オプション』を渡して、インスタンス化（実体化）することで、Vue.jsを実行することができます。
 
 <br>
-Vue.jsのオプション一覧<br>
 
+### 『el』オプションにマウントする要素を指定し、『data』を表示する
+<pre>
+var vm = new Vue({
+  // options
+  el: '#app',
+  data: {
+    message: 'Hello Vue.js!'
+    プロパティ名: 値
+  }
+})
+</pre>
+<br>
+※ Vue.jsのオプション一覧<br>
+
+[https://012-jp.vuejs.org/api/options.html](https://012-jp.vuejs.org/api/options.html)
+
+<br>
+<br>
+
+
+## ■ データバインディングについて
+簡単に言うと、データと描画を同期する仕組みで、先ほど『message』プロパティを表示したのもデータバインディングの例となります。<br>
+
+![vue_pra02](https://user-images.githubusercontent.com/17002094/49080939-9a1f0b80-f288-11e8-96a9-17c6ebcee656.jpg)
+
+### データバインディングの種類
+<pre>
+・ 単方向バインティング（One Way）<br>
+・ 双方向バインティング（Two Way）<br>
+・ ワンタイムバインティング（One Time）
+</pre>
+
+<br>
+<br>
+
+## ■ Mustache構文（マスタッシュ）
+『message』プロパティを二重波かっこで囲みましたが、このような構文を**マスタッシュ構文**といいます。
+<pre>
+{{  }}
+</pre>
+<br>
+
+<img width="631" alt="2018-11-27 21 25 24" src="https://user-images.githubusercontent.com/17002094/49081700-faaf4800-f28a-11e8-984b-4640f43c9f2e.png">
 
