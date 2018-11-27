@@ -13,3 +13,25 @@ JSFiddleの使い方・便利な設定<br>
 ・ Auto-run code　→　Runを押さなくても自動でプログラムが実行される<br>
 ・ clear-console on run　→　Runが実行される度にコンソールをクリアする
 </pre>
+
+## ■ Vue.jsを読み込もう
+### Vue.js org
+https://jp.vuejs.org/v2/guide/installation.html#ad
+
+<br>
+
+## ■ Vueインスタンスとは
+インスタンスとは、クラス（設計図）を実体化すること。オブジェクト志向のプログラミング言語で使います。
+
+<pre>
+var vm = new Vue({
+  // オプション
+  オプション名: 値 　←　左記のようにハッシュ形式で指定
+})
+</pre>
+Vue関数に『オプション』を渡して、インスタンス化（実体化）することで、Vue.jsを実行することができます。
+
+<br>
+Vue.jsのオプション一覧<br>
+
+
