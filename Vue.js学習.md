@@ -73,7 +73,7 @@ var vm = new Vue({
 <br>
 
 ## ■ Mustache構文（マスタッシュ）
-『message』プロパティを二重波かっこで囲みましたが、このような構文を**マスタッシュ構文**といいます。
+『message』プロパティを二重の中カッコで囲みましたが、このような構文を**マスタッシュ構文**といいます。
 <pre>
 {{  }}
 </pre>
@@ -81,3 +81,36 @@ var vm = new Vue({
 
 <img width="631" alt="2018-11-27 21 25 24" src="https://user-images.githubusercontent.com/17002094/49081700-faaf4800-f28a-11e8-984b-4640f43c9f2e.png">
 
+<br>
+<br>
+
+## ■ dataオプションにオブジェクトや配列を設定してみよう
+<pre>
+var vm = new Vue({
+  el: '#app',
+  data: {
+    message: 'Hello Vue.js!',
+    count: 0,
+    user: {
+      lastName: 'Yamada',
+      firstName: 'Taro',
+      prefecture: 'Tokyo',
+    },
+    colors: ['Red', 'Green', 'Blue']
+  }
+})
+</pre>
+
+<br>
+<br>
+
+## ■ ディレクティブとは
+
+<img width="608" alt="2018-11-27 21 37 55" src="https://user-images.githubusercontent.com/17002094/49082279-bae96000-f28c-11e8-81be-4c7f165bcb8e.png">
+
+代表的なディレクティブが下記となっています。
+
+<img width="589" alt="2018-11-27 21 39 54" src="https://user-images.githubusercontent.com/17002094/49082399-026fec00-f28d-11e8-840f-fb0761d44757.png">
+
+### ディレクティブ一覧
+[https://012-jp.vuejs.org/api/directives.html](https://012-jp.vuejs.org/api/directives.html)
