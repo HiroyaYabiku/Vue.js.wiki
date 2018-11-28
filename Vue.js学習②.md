@@ -1,4 +1,4 @@
-# 【ディレクティブとは】
+# 【ディレクティブ】
 <br>
 
 <img width="608" alt="2018-11-27 21 37 55" src="https://user-images.githubusercontent.com/17002094/49082279-bae96000-f28c-11e8-81be-4c7f165bcb8e.png">
