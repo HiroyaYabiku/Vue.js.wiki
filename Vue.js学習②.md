@@ -30,4 +30,14 @@ v-bindディレクティブを使うことで、UIにdataオプションをバ�
 v-ifを使用した場合、非表示の時はDOMレベルで削除されます。<br>
 要素を頻繁に表示 / 非表示を繰り返す場合、描画コストが高くなる恐れがあるので注意が必要。
 
-対策としては、cssのdiplayプロパティを利用して表示 / 非表示を切り替える**v-showディレクティブ**を使用する。
+<br>
+<br>
+
+## ■ v-showについて
+
+条件分岐v-showは、DOMから要素を削除するのではなく、**cssのdisplayプロパティ**を øn/off することで表示 / 非表示を切り替えます。
+
+<img width="596" alt="2018-12-03 21 03 42" src="https://user-images.githubusercontent.com/17002094/49372725-f37eb300-f73e-11e8-83db-86afdd211f98.png">
+
+【応用】
+https://jp.vuejs.org/v2/guide/class-and-style.html
