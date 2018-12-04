@@ -18,6 +18,23 @@ v-bindディレクティブを使うことで、UIにdataオプションをバ�
 
 <img width="614" alt="2018-11-28 21 27 41" src="https://user-images.githubusercontent.com/17002094/49151861-77f2bf80-f354-11e8-809e-047aa04edeb7.png">
 
+
+### 【 html 】
+```
+<div id="app">
+  <input type="text" v-bind:value="message">
+</div>
+```
+### 【 js 】
+```
+var vm = new Vue({
+  el: '#app',
+  data: {
+    message: 'Hello Vue.js'
+  }
+})
+```
+
 <br>
 <br>
 
@@ -39,5 +56,3 @@ v-ifを使用した場合、非表示の時はDOMレベルで削除されます�
 
 <img width="596" alt="2018-12-03 21 03 42" src="https://user-images.githubusercontent.com/17002094/49372725-f37eb300-f73e-11e8-83db-86afdd211f98.png">
 
-【応用】
-https://jp.vuejs.org/v2/guide/class-and-style.html
