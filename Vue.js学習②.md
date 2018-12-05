@@ -76,7 +76,7 @@ var vm = new Vue({
 
 ## ■ v-showについて
 
-条件分岐v-showは、DOMから要素を削除するのではなく、**cssのdisplayプロパティ**を øn/off することで表示 / 非表示を切り替えます。
+条件分岐v-showは、DOMから要素を削除するのではなく、**cssのdisplayプロパティ**を on/off することで表示 / 非表示を切り替えます。
 
 <img width="596" alt="2018-12-03 21 03 42" src="https://user-images.githubusercontent.com/17002094/49372725-f37eb300-f73e-11e8-83db-86afdd211f98.png">
 
