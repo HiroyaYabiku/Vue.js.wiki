@@ -14,7 +14,7 @@
 <br>
 
 ## ■ v-bindについて
-v-bindディレクティブを使うことで、UIにdataオプションをバインド（結びつける）することができます。
+v-bindディレクティブを使うことで、UIにdataオプションを**バインド**（結びつける）することができます。
 
 <img width="614" alt="2018-11-28 21 27 41" src="https://user-images.githubusercontent.com/17002094/49151861-77f2bf80-f354-11e8-809e-047aa04edeb7.png">
 
@@ -47,6 +47,30 @@ var vm = new Vue({
 v-ifを使用した場合、非表示の時はDOMレベルで削除されます。<br>
 要素を頻繁に表示 / 非表示を繰り返す場合、描画コストが高くなる恐れがあるので注意が必要。
 
+### 【 html 】
+```
+<div id="app">
+  <div v-if="show">表示</div>
+  <div v-if="hide">非表示</div>
+</div>
+```
+
+### 【 js 】
+```
+var vm = new Vue({
+  el: '#app',
+  data: {
+    show: true,
+    hide: false
+  }
+})
+```
+
+```
+<button @click="show = !show">ボタン</button>
+```
+↑上記を書くことで簡単に表示 / 非表示を切り替えることができる。
+
 <br>
 <br>
 
@@ -55,4 +79,23 @@ v-ifを使用した場合、非表示の時はDOMレベルで削除されます�
 条件分岐v-showは、DOMから要素を削除するのではなく、**cssのdisplayプロパティ**を øn/off することで表示 / 非表示を切り替えます。
 
 <img width="596" alt="2018-12-03 21 03 42" src="https://user-images.githubusercontent.com/17002094/49372725-f37eb300-f73e-11e8-83db-86afdd211f98.png">
+
+### 【 html 】
+```
+<div id="app">
+  <div v-show="show">表示</div>
+  <div v-show="hide">非表示</div>
+</div>
+```
+
+### 【 js 】
+```
+var vm = new Vue({
+  el: '#app',
+  data: {
+    show: true,
+    hide: false
+  }
+})
+```
 
