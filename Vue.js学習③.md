@@ -76,3 +76,77 @@ var vm = new Vue({
 })
 ```
 
+<br>
+
+## ■ v-onについて
+v-on ディレクティブを使うことで、イベント発火時の JavaScript の実行が可能になります。
+
+<img width="630" alt="2018-12-11 21 34 41" src="https://user-images.githubusercontent.com/17002094/49801102-98773c80-fd8c-11e8-878f-6c9f66e541fe.png">
+
+<br>
+
+<hr>
+
+<br>
+
+v-on ディレクティブを使い、**ボタンをクリックしたら現在時刻を表示するプログラム**を書いてみましょう。
+
+### 【 html 】
+```
+<div id="app">
+  <button v-on:click="onclick">
+    Click !
+  </button>
+  <p>
+  {{ now }}
+  </p>
+</div>
+```
+
+### 【 js 】
+```
+var vm = new Vue({
+  el: '#app',
+  data: {
+    now: ''
+  },
+  methods: {
+    onclick: function() {
+    this.now = new Date().toLocaleString();
+    }
+  }
+})
+```
+
+<br>
+
+## ■ v-modelについて
+
+v-model ディレクティブを使用することで、form の input 要素 や textarea 要素、 select 要素に**双方向 (two-way) データバインディング**を作成することができ、Vue.jsの醍醐味の一つでもあります。
+
+<br>
+
+例題：
+input 要素に、Vueインスタンスのmessageプロパティをデータバインディングしてみましょう。
+
+　<hr>
+
+### 【 html 】
+```
+<div id="app">
+  <p>
+    <input type="text" v-model="message">    
+  </p>
+  {{ $data }}
+</div>
+```
+
+### 【 js 】
+```
+var vm = new Vue({
+  el: '#app',
+  data: {
+    message: 'Hello Vue.js'
+  }
+})
+```
